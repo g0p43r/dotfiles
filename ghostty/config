@@ -1,0 +1,14 @@
+# Ghostty: synthwave look with Nerd Font glyph coverage
+theme = Synthwave
+
+font-family = Hack Nerd Font Mono
+font-family-bold = Hack Nerd Font Mono
+font-family-italic = Hack Nerd Font Mono
+font-family-bold-italic = Hack Nerd Font Mono
+font-size = 15
+
+cursor-style = block
+cursor-color = #36f9f6
+cursor-text = #1a1b26
+
+command = /bin/zsh

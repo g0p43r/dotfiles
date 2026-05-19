@@ -1,0 +1,102 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "logo": {
+    "type": "small",
+    "source": "apple",
+    "padding": {
+      "left": 1,
+      "right": 3
+    },
+    "color": {
+      "1": "green",
+      "2": "bright_green"
+    }
+  },
+  "display": {
+    "separator": "  ",
+    "color": {
+      "keys": "green",
+      "title": "bright_green",
+      "output": "white",
+      "separator": "bright_black"
+    },
+    "key": {
+      "type": "both"
+    },
+    "bar": {
+      "char": {
+        "elapsed": "▓",
+        "total": "░"
+      },
+      "border": {
+        "left": "",
+        "right": ""
+      },
+      "color": {
+        "elapsed": "green",
+        "total": "bright_black",
+        "border": "green"
+      },
+      "width": 12
+    },
+    "percent": {
+      "type": [
+        "bar",
+        "num-color"
+      ]
+    }
+  },
+  "modules": [
+    {
+      "type": "title",
+      "key": " ",
+      "keyIcon": "󰌽",
+      "color": {
+        "user": "bright_green",
+        "at": "green",
+        "host": "cyan"
+      }
+    },
+    {
+      "type": "separator",
+      "string": "════════════════════════════",
+      "outputColor": "bright_black"
+    },
+    {
+      "type": "os",
+      "key": "kernel"
+    },
+    {
+      "type": "terminal",
+      "key": "term"
+    },
+    {
+      "type": "shell",
+      "key": "shell"
+    },
+    {
+      "type": "cpu",
+      "key": "silicon"
+    },
+    {
+      "type": "memory",
+      "key": "ram"
+    },
+    {
+      "type": "uptime",
+      "key": "uptime"
+    },
+    {
+      "type": "battery",
+      "key": "power"
+    },
+    {
+      "type": "break"
+    },
+    {
+      "type": "colors",
+      "paddingLeft": 2,
+      "symbol": "circle"
+    }
+  ]
+}
